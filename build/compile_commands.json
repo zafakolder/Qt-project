@@ -1,0 +1,38 @@
+[
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\MiniTrello_autogen\\mocs_compilation.cpp.obj -c F:\\Qt\\Labs\\build\\MiniTrello_autogen\\mocs_compilation.cpp",
+  "file": "F:/Qt/Labs/build/MiniTrello_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/MiniTrello_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\main.cpp.obj -c F:\\Qt\\Labs\\main.cpp",
+  "file": "F:/Qt/Labs/main.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/main.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\boardwindow.cpp.obj -c F:\\Qt\\Labs\\boardwindow.cpp",
+  "file": "F:/Qt/Labs/boardwindow.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\columnwidget.cpp.obj -c F:\\Qt\\Labs\\columnwidget.cpp",
+  "file": "F:/Qt/Labs/columnwidget.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_TESTCASE_BUILDDIR=\\\"F:/Qt/Labs/build\\\" -DQT_TESTCASE_SOURCEDIR=\\\"F:/Qt/Labs\\\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\tst_json_storage.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\tst_json_storage.dir\\tst_json_storage_autogen\\mocs_compilation.cpp.obj -c F:\\Qt\\Labs\\build\\tst_json_storage_autogen\\mocs_compilation.cpp",
+  "file": "F:/Qt/Labs/build/tst_json_storage_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/tst_json_storage.dir/tst_json_storage_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_TESTCASE_BUILDDIR=\\\"F:/Qt/Labs/build\\\" -DQT_TESTCASE_SOURCEDIR=\\\"F:/Qt/Labs\\\" -DQT_TESTLIB_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\tst_json_storage.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\tst_json_storage.dir\\tests\\tst_json_storage.cpp.obj -c F:\\Qt\\Labs\\tests\\tst_json_storage.cpp",
+  "file": "F:/Qt/Labs/tests/tst_json_storage.cpp",
+  "output": "CMakeFiles/tst_json_storage.dir/tests/tst_json_storage.cpp.obj"
+}
+]

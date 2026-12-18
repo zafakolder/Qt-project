@@ -1,0 +1,26 @@
+Start testing: Dec 18 06:49 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/1 Testing: TestJsonStorage
+1/1 Test: TestJsonStorage
+Command: "F:/Qt/Labs/build/tst_json_storage.exe"
+Directory: F:/Qt/Labs/build
+"TestJsonStorage" start time: Dec 18 06:49 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+********* Start testing of TestJsonStorage *********
+Config: Using QtTest library 6.5.3, Qt 6.5.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 11.2.0), windows 10
+PASS   : TestJsonStorage::initTestCase()
+PASS   : TestJsonStorage::roundTrip()
+PASS   : TestJsonStorage::corruptedFile()
+PASS   : TestJsonStorage::cleanupTestCase()
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 26ms
+********* Finished testing of TestJsonStorage *********
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"TestJsonStorage" end time: Dec 18 06:49 RTZ 2 (çèìà)
+"TestJsonStorage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 18 06:49 RTZ 2 (çèìà)

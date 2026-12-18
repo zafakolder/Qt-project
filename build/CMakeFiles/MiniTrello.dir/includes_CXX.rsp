@@ -1,0 +1,1 @@
+-IF:/Qt/Labs/build/MiniTrello_autogen/include -isystem F:/Qt/6.5.3/mingw_64/include/QtWidgets -isystem F:/Qt/6.5.3/mingw_64/include -isystem F:/Qt/6.5.3/mingw_64/include/QtCore -isystem "F:/Qt/6.5.3/mingw_64/mkspecs/win32-g++" -isystem F:/Qt/6.5.3/mingw_64/include/QtGui

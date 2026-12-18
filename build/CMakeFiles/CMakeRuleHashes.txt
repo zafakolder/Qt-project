@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+3478a49b362bd6a3223e6907f8955015 CMakeFiles/MiniTrello_autogen
+3478a49b362bd6a3223e6907f8955015 CMakeFiles/tst_json_storage_autogen
+be8419df0fd9892992fae4f043109ac7 MiniTrello_autogen/timestamp
+1793c85b910b90291d1139c94110e167 tst_json_storage_autogen/timestamp
