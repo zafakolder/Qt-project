@@ -3,7 +3,8 @@
 Настольное приложение-канбан в стиле Trello: колонки, карточки,
 перетаскивание и сохранение состояния в JSON.
 
-docs/board.png
+![Главная](docs/board.png)
+
 
 ---
 
@@ -147,7 +148,8 @@ ctest --verbose
 ---
 ## Диаграмма
 
-docs/Diagram.drawio.png
+![Диаграмма](docs/Diagram.drawio.png)
+
 ---
 
 ## Лицензия
