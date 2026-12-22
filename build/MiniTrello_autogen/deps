@@ -108,10 +108,20 @@ MiniTrello_autogen/timestamp: \
 	F:/CMake/share/cmake-4.5/Modules/Platform/Windows-windres.cmake \
 	F:/CMake/share/cmake-4.5/Modules/Platform/Windows.cmake \
 	F:/CMake/share/cmake-4.5/Modules/Platform/WindowsPaths.cmake \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QAbstractListModel \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QByteArray \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QHash \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QList \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QObject \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QPair \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QSortFilterProxyModel \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QString \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/QStringList \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/QVector \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/q20memory.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/q20type_traits.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractitemmodel.h \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractproxymodel.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qalgorithms.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qanystringview.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qarraydata.h \
@@ -185,6 +195,7 @@ MiniTrello_autogen/timestamp: \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qsharedpointer.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qsharedpointer_impl.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qsize.h \
+	F:/Qt/6.5.3/mingw_64/include/QtCore/qsortfilterproxymodel.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qstring.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qstringalgorithms.h \
 	F:/Qt/6.5.3/mingw_64/include/QtCore/qstringbuilder.h \
@@ -249,8 +260,9 @@ MiniTrello_autogen/timestamp: \
 	F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs.h \
 	F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs_win.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/QFrame \
-	F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListWidget \
+	F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListView \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/QMainWindow \
+	F:/Qt/6.5.3/mingw_64/include/QtWidgets/QWidget \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemview.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
@@ -258,7 +270,6 @@ MiniTrello_autogen/timestamp: \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qframe.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistview.h \
-	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistwidget.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmainwindow.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qrubberband.h \
 	F:/Qt/6.5.3/mingw_64/include/QtWidgets/qsizepolicy.h \
@@ -369,6 +380,52 @@ MiniTrello_autogen/timestamp: \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-relwithdebinfo.cmake \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkConfigVersion.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkConfigVersionImpl.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkDependencies.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkPlugins.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkVersionlessTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QSchannelBackendPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QSchannelBackendPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QSchannelBackendPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QSchannelBackendPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlAdditionalTargetInfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfig.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersion.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersionImpl.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlDependencies.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlPlugins.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlTargets-relwithdebinfo.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlTargets.cmake \
+	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlVersionlessTargets.cmake \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Test/Qt6TestAdditionalTargetInfo.cmake \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Test/Qt6TestConfig.cmake \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Test/Qt6TestConfigVersion.cmake \
@@ -406,6 +463,10 @@ MiniTrello_autogen/timestamp: \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateTargets.cmake \
 	F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateVersionlessTargets.cmake \
 	F:/Qt/Labs/CMakeLists.txt \
+	F:/Qt/Labs/boardfilterproxy.cpp \
+	F:/Qt/Labs/boardfilterproxy.h \
+	F:/Qt/Labs/boardmodel.cpp \
+	F:/Qt/Labs/boardmodel.h \
 	F:/Qt/Labs/boardwindow.cpp \
 	F:/Qt/Labs/boardwindow.h \
 	F:/Qt/Labs/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake \
@@ -414,7 +475,15 @@ MiniTrello_autogen/timestamp: \
 	F:/Qt/Labs/build/MiniTrello_autogen/moc_predefs.h \
 	F:/Qt/Labs/columnwidget.cpp \
 	F:/Qt/Labs/columnwidget.h \
+	F:/Qt/Labs/logger.cpp \
+	F:/Qt/Labs/logger.h \
 	F:/Qt/Labs/main.cpp \
+	F:/Qt/Labs/platformservices.cpp \
+	F:/Qt/Labs/platformservices.h \
+	F:/Qt/Labs/sqlstorage.cpp \
+	F:/Qt/Labs/sqlstorage.h \
+	F:/Qt/Labs/syncservice.cpp \
+	F:/Qt/Labs/syncservice.h \
 	F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed/limits.h \
 	F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed/syslimits.h \
 	F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/algorithm \

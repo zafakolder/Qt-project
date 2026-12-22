@@ -350,8 +350,7 @@ CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj: \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qsizepolicy.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qcursor.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qbitmap.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListWidget \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistwidget.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListView \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistview.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemview.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
@@ -370,6 +369,21 @@ CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj: \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabbar.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabwidget.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qrubberband.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QString \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qstring.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QStringList \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qstringlist.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QWidget \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qwidget.h F:\Qt\Labs\boardmodel.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QAbstractListModel \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractitemmodel.h \
+ F:\Qt\Labs\boardfilterproxy.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QSortFilterProxyModel \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qsortfilterproxymodel.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractproxymodel.h \
+ F:\Qt\Labs\logger.h F:/Qt/6.5.3/mingw_64/include/QtCore/QMutex \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qmutex.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qtsan_impl.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/QLabel \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlabel.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qpicture.h \
@@ -396,6 +410,11 @@ CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj: \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmenu.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/QAction \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qaction.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QMessageBox \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmessagebox.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qdialog.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/QDrag \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qdrag.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/QDragEnterEvent \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qevent.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreevent.h \
@@ -422,4 +441,6 @@ CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj: \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QMimeData \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qmimedata.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QDataStream \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qdatastream.h
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qdatastream.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QDebug \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qdebug.h

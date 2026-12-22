@@ -1,27 +1,63 @@
 [
 {
   "directory": "F:/Qt/Labs/build",
-  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\MiniTrello_autogen\\mocs_compilation.cpp.obj -c F:\\Qt\\Labs\\build\\MiniTrello_autogen\\mocs_compilation.cpp",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\MiniTrello_autogen\\mocs_compilation.cpp.obj -c F:\\Qt\\Labs\\build\\MiniTrello_autogen\\mocs_compilation.cpp",
   "file": "F:/Qt/Labs/build/MiniTrello_autogen/mocs_compilation.cpp",
   "output": "CMakeFiles/MiniTrello.dir/MiniTrello_autogen/mocs_compilation.cpp.obj"
 },
 {
   "directory": "F:/Qt/Labs/build",
-  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\main.cpp.obj -c F:\\Qt\\Labs\\main.cpp",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\main.cpp.obj -c F:\\Qt\\Labs\\main.cpp",
   "file": "F:/Qt/Labs/main.cpp",
   "output": "CMakeFiles/MiniTrello.dir/main.cpp.obj"
 },
 {
   "directory": "F:/Qt/Labs/build",
-  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\boardwindow.cpp.obj -c F:\\Qt\\Labs\\boardwindow.cpp",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\boardwindow.cpp.obj -c F:\\Qt\\Labs\\boardwindow.cpp",
   "file": "F:/Qt/Labs/boardwindow.cpp",
   "output": "CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj"
 },
 {
   "directory": "F:/Qt/Labs/build",
-  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\columnwidget.cpp.obj -c F:\\Qt\\Labs\\columnwidget.cpp",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\columnwidget.cpp.obj -c F:\\Qt\\Labs\\columnwidget.cpp",
   "file": "F:/Qt/Labs/columnwidget.cpp",
   "output": "CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\boardmodel.cpp.obj -c F:\\Qt\\Labs\\boardmodel.cpp",
+  "file": "F:/Qt/Labs/boardmodel.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\boardfilterproxy.cpp.obj -c F:\\Qt\\Labs\\boardfilterproxy.cpp",
+  "file": "F:/Qt/Labs/boardfilterproxy.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\logger.cpp.obj -c F:\\Qt\\Labs\\logger.cpp",
+  "file": "F:/Qt/Labs/logger.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/logger.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\platformservices.cpp.obj -c F:\\Qt\\Labs\\platformservices.cpp",
+  "file": "F:/Qt/Labs/platformservices.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/platformservices.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\sqlstorage.cpp.obj -c F:\\Qt\\Labs\\sqlstorage.cpp",
+  "file": "F:/Qt/Labs/sqlstorage.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj"
+},
+{
+  "directory": "F:/Qt/Labs/build",
+  "command": "F:\\Qt\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\MiniTrello.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MiniTrello.dir\\syncservice.cpp.obj -c F:\\Qt\\Labs\\syncservice.cpp",
+  "file": "F:/Qt/Labs/syncservice.cpp",
+  "output": "CMakeFiles/MiniTrello.dir/syncservice.cpp.obj"
 },
 {
   "directory": "F:/Qt/Labs/build",

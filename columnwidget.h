@@ -1,56 +1,86 @@
 #pragma once
 
 #include <QFrame>
-#include <QListWidget>
+#include <QListView>
+#include <QString>
+#include <QStringList>
+#include <QWidget>
 
+class BoardModel;
+class BoardFilterProxyModel;
 class QLabel;
 class QLineEdit;
 class QPushButton;
+class QVBoxLayout;
 
-// Список карточек: поддерживает перетаскивание внутри колонки
-// и перенос карточки из другой колонки.
-class CardListWidget : public QListWidget
+/**
+ * @class CardListWidget
+ * @brief Список карточек колонки: QListView над прокси-моделью.
+ *
+ * Поддерживает перетаскивание карточек внутри колонки (переупорядочивание)
+ * и между колонками (перенос через MIME-поток).
+ */
+class CardListWidget : public QListView
 {
     Q_OBJECT
 public:
-    explicit CardListWidget(QWidget *parent = nullptr);
-
-    void addCard(const QString &text);
-    QStringList cardTexts() const;
+    explicit CardListWidget(BoardModel *model,
+                            BoardFilterProxyModel *proxy,
+                            QWidget *parent = nullptr);
 
 protected:
     void dragEnterEvent(QDragEnterEvent *event) override;
+    void dragMoveEvent(QDragMoveEvent *event) override;
     void dropEvent(QDropEvent *event) override;
+    void startDrag(Qt::DropActions supportedActions) override;
 
 private slots:
     void showCardMenu(const QPoint &pos);
 
 private:
-    void removeCardByText(const QString &text, CardListWidget *source);
+    BoardModel *m_model = nullptr;
+    BoardFilterProxyModel *m_proxy = nullptr;
 };
 
-// Колонка: заголовок, список карточек и поле добавления.
+/**
+ * @class ColumnWidget
+ * @brief Колонка доски: заголовок, кнопка удаления и список карточек.
+ */
 class ColumnWidget : public QFrame
 {
     Q_OBJECT
 public:
     explicit ColumnWidget(const QString &title, QWidget *parent = nullptr);
 
-    void addCard(const QString &text);
-    void loadCards(const QStringList &texts);
-    QStringList cards() const;
     QString title() const;
+    QStringList cards() const;
+    void loadCards(const QStringList &cards);
+    void addCard(const QString &text);
+    void applySearchFilter(const QString &text);
+
+    /** Прокси-модель колонки — нужна доске для поиска по карточкам. */
+    BoardFilterProxyModel *proxy() const { return m_proxy; }
 
 signals:
-    void deleteRequested(ColumnWidget *column);   // <-- НОВОЕ
+    /** Пользователь нажал «×» — колонку просят удалить. */
+    void deleteRequested(ColumnWidget *column);
 
 private slots:
     void onAddClicked();
-    void showColumnMenu(const QPoint &pos);       // <-- НОВОЕ (контекстное меню, можно оставить)
+    void showColumnMenu(const QPoint &pos);
+    void sortAscending();
+    void sortDescending();
+    void resetSorting();
 
 private:
-    QLabel *titleLabel_;
-    CardListWidget *list_;
-    QLineEdit *input_;
-    QPushButton *deleteButton_;                   // <-- НОВОЕ
+    QString m_title;
+
+    QLabel *m_titleLabel    = nullptr;
+    CardListWidget *m_list  = nullptr;
+    QLineEdit *m_input      = nullptr;
+    QPushButton *m_addButton    = nullptr;
+    QPushButton *m_deleteButton = nullptr;
+
+    BoardModel *m_model            = nullptr;
+    BoardFilterProxyModel *m_proxy = nullptr;
 };

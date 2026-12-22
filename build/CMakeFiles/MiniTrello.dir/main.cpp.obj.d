@@ -362,5 +362,11 @@ CMakeFiles/MiniTrello.dir/main.cpp.obj: F:\Qt\Labs\main.cpp \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qfontinfo.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qsizepolicy.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabwidget.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QList \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qlist.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QVector \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qvector.h
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qvector.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QPair \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qpair.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QStringList \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qstringlist.h

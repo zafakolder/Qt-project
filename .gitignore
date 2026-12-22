@@ -1,0 +1,38 @@
+# Сборка CMake
+build/
+build-*/
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Объектные и промежуточные файлы
+*.o
+*.obj
+*.obj.timestamp
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Исполняемые файлы и библиотеки
+*.exe
+*.dll
+*.lib
+*.a
+
+# Ресурсы Qt (генерируются из .qrc)
+qrc_*
+
+# Настройки Qt Creator / VS Code
+*.pro.user
+.vscode/
+!.vscode/settings.json
+!.vscode/c_cpp_properties.json
+
+# Логи и временные файлы
+*.log
+*.autosave
+
+# Каталог дистрибутива (собранный, не исходники)
+# dist/          — раскомментируй, если не хочешь хранить готовые сборки в репозитории

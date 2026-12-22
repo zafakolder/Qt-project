@@ -1,5 +1,8 @@
 F:/Qt/Labs/build/MiniTrello_autogen/EWIEGA46WW/moc_boardwindow.cpp: F:/Qt/Labs/boardwindow.h \
   F:/Qt/Labs/build/MiniTrello_autogen/moc_predefs.h \
+  F:/Qt/6.5.3/mingw_64/include/QtCore/QList \
+  F:/Qt/6.5.3/mingw_64/include/QtCore/QPair \
+  F:/Qt/6.5.3/mingw_64/include/QtCore/QStringList \
   F:/Qt/6.5.3/mingw_64/include/QtCore/QVector \
   F:/Qt/6.5.3/mingw_64/include/QtCore/q20memory.h \
   F:/Qt/6.5.3/mingw_64/include/QtCore/q20type_traits.h \

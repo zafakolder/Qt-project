@@ -240,6 +240,54 @@ MiniTrello_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/MiniTrello_autogen/mocs_compilation.cpp.s
 .PHONY : MiniTrello_autogen/mocs_compilation.cpp.s
 
+boardfilterproxy.obj: boardfilterproxy.cpp.obj
+.PHONY : boardfilterproxy.obj
+
+# target to build an object file
+boardfilterproxy.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj
+.PHONY : boardfilterproxy.cpp.obj
+
+boardfilterproxy.i: boardfilterproxy.cpp.i
+.PHONY : boardfilterproxy.i
+
+# target to preprocess a source file
+boardfilterproxy.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.i
+.PHONY : boardfilterproxy.cpp.i
+
+boardfilterproxy.s: boardfilterproxy.cpp.s
+.PHONY : boardfilterproxy.s
+
+# target to generate assembly for a file
+boardfilterproxy.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.s
+.PHONY : boardfilterproxy.cpp.s
+
+boardmodel.obj: boardmodel.cpp.obj
+.PHONY : boardmodel.obj
+
+# target to build an object file
+boardmodel.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj
+.PHONY : boardmodel.cpp.obj
+
+boardmodel.i: boardmodel.cpp.i
+.PHONY : boardmodel.i
+
+# target to preprocess a source file
+boardmodel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/boardmodel.cpp.i
+.PHONY : boardmodel.cpp.i
+
+boardmodel.s: boardmodel.cpp.s
+.PHONY : boardmodel.s
+
+# target to generate assembly for a file
+boardmodel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/boardmodel.cpp.s
+.PHONY : boardmodel.cpp.s
+
 boardwindow.obj: boardwindow.cpp.obj
 .PHONY : boardwindow.obj
 
@@ -288,6 +336,30 @@ columnwidget.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/columnwidget.cpp.s
 .PHONY : columnwidget.cpp.s
 
+logger.obj: logger.cpp.obj
+.PHONY : logger.obj
+
+# target to build an object file
+logger.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/logger.cpp.obj
+.PHONY : logger.cpp.obj
+
+logger.i: logger.cpp.i
+.PHONY : logger.i
+
+# target to preprocess a source file
+logger.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/logger.cpp.i
+.PHONY : logger.cpp.i
+
+logger.s: logger.cpp.s
+.PHONY : logger.s
+
+# target to generate assembly for a file
+logger.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/logger.cpp.s
+.PHONY : logger.cpp.s
+
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
@@ -311,6 +383,78 @@ main.s: main.cpp.s
 main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/main.cpp.s
 .PHONY : main.cpp.s
+
+platformservices.obj: platformservices.cpp.obj
+.PHONY : platformservices.obj
+
+# target to build an object file
+platformservices.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/platformservices.cpp.obj
+.PHONY : platformservices.cpp.obj
+
+platformservices.i: platformservices.cpp.i
+.PHONY : platformservices.i
+
+# target to preprocess a source file
+platformservices.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/platformservices.cpp.i
+.PHONY : platformservices.cpp.i
+
+platformservices.s: platformservices.cpp.s
+.PHONY : platformservices.s
+
+# target to generate assembly for a file
+platformservices.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/platformservices.cpp.s
+.PHONY : platformservices.cpp.s
+
+sqlstorage.obj: sqlstorage.cpp.obj
+.PHONY : sqlstorage.obj
+
+# target to build an object file
+sqlstorage.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj
+.PHONY : sqlstorage.cpp.obj
+
+sqlstorage.i: sqlstorage.cpp.i
+.PHONY : sqlstorage.i
+
+# target to preprocess a source file
+sqlstorage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/sqlstorage.cpp.i
+.PHONY : sqlstorage.cpp.i
+
+sqlstorage.s: sqlstorage.cpp.s
+.PHONY : sqlstorage.s
+
+# target to generate assembly for a file
+sqlstorage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/sqlstorage.cpp.s
+.PHONY : sqlstorage.cpp.s
+
+syncservice.obj: syncservice.cpp.obj
+.PHONY : syncservice.obj
+
+# target to build an object file
+syncservice.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/syncservice.cpp.obj
+.PHONY : syncservice.cpp.obj
+
+syncservice.i: syncservice.cpp.i
+.PHONY : syncservice.i
+
+# target to preprocess a source file
+syncservice.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/syncservice.cpp.i
+.PHONY : syncservice.cpp.i
+
+syncservice.s: syncservice.cpp.s
+.PHONY : syncservice.s
+
+# target to generate assembly for a file
+syncservice.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\MiniTrello.dir\build.make CMakeFiles/MiniTrello.dir/syncservice.cpp.s
+.PHONY : syncservice.cpp.s
 
 tests/tst_json_storage.obj: tests/tst_json_storage.cpp.obj
 .PHONY : tests/tst_json_storage.obj
@@ -378,15 +522,33 @@ help:
 	@echo ... MiniTrello_autogen/mocs_compilation.obj
 	@echo ... MiniTrello_autogen/mocs_compilation.i
 	@echo ... MiniTrello_autogen/mocs_compilation.s
+	@echo ... boardfilterproxy.obj
+	@echo ... boardfilterproxy.i
+	@echo ... boardfilterproxy.s
+	@echo ... boardmodel.obj
+	@echo ... boardmodel.i
+	@echo ... boardmodel.s
 	@echo ... boardwindow.obj
 	@echo ... boardwindow.i
 	@echo ... boardwindow.s
 	@echo ... columnwidget.obj
 	@echo ... columnwidget.i
 	@echo ... columnwidget.s
+	@echo ... logger.obj
+	@echo ... logger.i
+	@echo ... logger.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
+	@echo ... platformservices.obj
+	@echo ... platformservices.i
+	@echo ... platformservices.s
+	@echo ... sqlstorage.obj
+	@echo ... sqlstorage.i
+	@echo ... sqlstorage.s
+	@echo ... syncservice.obj
+	@echo ... syncservice.i
+	@echo ... syncservice.s
 	@echo ... tests/tst_json_storage.obj
 	@echo ... tests/tst_json_storage.i
 	@echo ... tests/tst_json_storage.s

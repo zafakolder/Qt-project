@@ -137,12 +137,108 @@ CMakeFiles/MiniTrello.dir/columnwidget.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/columnwidget.cpp.s"
 	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\columnwidget.cpp -o CMakeFiles\MiniTrello.dir\columnwidget.cpp.s
 
+CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj: CMakeFiles/MiniTrello.dir/flags.make
+CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj: CMakeFiles/MiniTrello.dir/includes_CXX.rsp
+CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj: F:/Qt/Labs/boardmodel.cpp
+CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj: CMakeFiles/MiniTrello.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj -MF CMakeFiles\MiniTrello.dir\boardmodel.cpp.obj.d -o CMakeFiles\MiniTrello.dir\boardmodel.cpp.obj -c F:\Qt\Labs\boardmodel.cpp
+
+CMakeFiles/MiniTrello.dir/boardmodel.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MiniTrello.dir/boardmodel.cpp.i"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\Qt\Labs\boardmodel.cpp > CMakeFiles\MiniTrello.dir\boardmodel.cpp.i
+
+CMakeFiles/MiniTrello.dir/boardmodel.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/boardmodel.cpp.s"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\boardmodel.cpp -o CMakeFiles\MiniTrello.dir\boardmodel.cpp.s
+
+CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj: CMakeFiles/MiniTrello.dir/flags.make
+CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj: CMakeFiles/MiniTrello.dir/includes_CXX.rsp
+CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj: F:/Qt/Labs/boardfilterproxy.cpp
+CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj: CMakeFiles/MiniTrello.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj -MF CMakeFiles\MiniTrello.dir\boardfilterproxy.cpp.obj.d -o CMakeFiles\MiniTrello.dir\boardfilterproxy.cpp.obj -c F:\Qt\Labs\boardfilterproxy.cpp
+
+CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.i"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\Qt\Labs\boardfilterproxy.cpp > CMakeFiles\MiniTrello.dir\boardfilterproxy.cpp.i
+
+CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.s"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\boardfilterproxy.cpp -o CMakeFiles\MiniTrello.dir\boardfilterproxy.cpp.s
+
+CMakeFiles/MiniTrello.dir/logger.cpp.obj: CMakeFiles/MiniTrello.dir/flags.make
+CMakeFiles/MiniTrello.dir/logger.cpp.obj: CMakeFiles/MiniTrello.dir/includes_CXX.rsp
+CMakeFiles/MiniTrello.dir/logger.cpp.obj: F:/Qt/Labs/logger.cpp
+CMakeFiles/MiniTrello.dir/logger.cpp.obj: CMakeFiles/MiniTrello.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/MiniTrello.dir/logger.cpp.obj"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MiniTrello.dir/logger.cpp.obj -MF CMakeFiles\MiniTrello.dir\logger.cpp.obj.d -o CMakeFiles\MiniTrello.dir\logger.cpp.obj -c F:\Qt\Labs\logger.cpp
+
+CMakeFiles/MiniTrello.dir/logger.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MiniTrello.dir/logger.cpp.i"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\Qt\Labs\logger.cpp > CMakeFiles\MiniTrello.dir\logger.cpp.i
+
+CMakeFiles/MiniTrello.dir/logger.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/logger.cpp.s"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\logger.cpp -o CMakeFiles\MiniTrello.dir\logger.cpp.s
+
+CMakeFiles/MiniTrello.dir/platformservices.cpp.obj: CMakeFiles/MiniTrello.dir/flags.make
+CMakeFiles/MiniTrello.dir/platformservices.cpp.obj: CMakeFiles/MiniTrello.dir/includes_CXX.rsp
+CMakeFiles/MiniTrello.dir/platformservices.cpp.obj: F:/Qt/Labs/platformservices.cpp
+CMakeFiles/MiniTrello.dir/platformservices.cpp.obj: CMakeFiles/MiniTrello.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/MiniTrello.dir/platformservices.cpp.obj"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MiniTrello.dir/platformservices.cpp.obj -MF CMakeFiles\MiniTrello.dir\platformservices.cpp.obj.d -o CMakeFiles\MiniTrello.dir\platformservices.cpp.obj -c F:\Qt\Labs\platformservices.cpp
+
+CMakeFiles/MiniTrello.dir/platformservices.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MiniTrello.dir/platformservices.cpp.i"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\Qt\Labs\platformservices.cpp > CMakeFiles\MiniTrello.dir\platformservices.cpp.i
+
+CMakeFiles/MiniTrello.dir/platformservices.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/platformservices.cpp.s"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\platformservices.cpp -o CMakeFiles\MiniTrello.dir\platformservices.cpp.s
+
+CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj: CMakeFiles/MiniTrello.dir/flags.make
+CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj: CMakeFiles/MiniTrello.dir/includes_CXX.rsp
+CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj: F:/Qt/Labs/sqlstorage.cpp
+CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj: CMakeFiles/MiniTrello.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj -MF CMakeFiles\MiniTrello.dir\sqlstorage.cpp.obj.d -o CMakeFiles\MiniTrello.dir\sqlstorage.cpp.obj -c F:\Qt\Labs\sqlstorage.cpp
+
+CMakeFiles/MiniTrello.dir/sqlstorage.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MiniTrello.dir/sqlstorage.cpp.i"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\Qt\Labs\sqlstorage.cpp > CMakeFiles\MiniTrello.dir\sqlstorage.cpp.i
+
+CMakeFiles/MiniTrello.dir/sqlstorage.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/sqlstorage.cpp.s"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\sqlstorage.cpp -o CMakeFiles\MiniTrello.dir\sqlstorage.cpp.s
+
+CMakeFiles/MiniTrello.dir/syncservice.cpp.obj: CMakeFiles/MiniTrello.dir/flags.make
+CMakeFiles/MiniTrello.dir/syncservice.cpp.obj: CMakeFiles/MiniTrello.dir/includes_CXX.rsp
+CMakeFiles/MiniTrello.dir/syncservice.cpp.obj: F:/Qt/Labs/syncservice.cpp
+CMakeFiles/MiniTrello.dir/syncservice.cpp.obj: CMakeFiles/MiniTrello.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/MiniTrello.dir/syncservice.cpp.obj"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MiniTrello.dir/syncservice.cpp.obj -MF CMakeFiles\MiniTrello.dir\syncservice.cpp.obj.d -o CMakeFiles\MiniTrello.dir\syncservice.cpp.obj -c F:\Qt\Labs\syncservice.cpp
+
+CMakeFiles/MiniTrello.dir/syncservice.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MiniTrello.dir/syncservice.cpp.i"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\Qt\Labs\syncservice.cpp > CMakeFiles\MiniTrello.dir\syncservice.cpp.i
+
+CMakeFiles/MiniTrello.dir/syncservice.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MiniTrello.dir/syncservice.cpp.s"
+	F:\Qt\Tools\mingw1120_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\Qt\Labs\syncservice.cpp -o CMakeFiles\MiniTrello.dir\syncservice.cpp.s
+
 # Object files for target MiniTrello
 MiniTrello_OBJECTS = \
 "CMakeFiles/MiniTrello.dir/MiniTrello_autogen/mocs_compilation.cpp.obj" \
 "CMakeFiles/MiniTrello.dir/main.cpp.obj" \
 "CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj" \
-"CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj"
+"CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj" \
+"CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj" \
+"CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj" \
+"CMakeFiles/MiniTrello.dir/logger.cpp.obj" \
+"CMakeFiles/MiniTrello.dir/platformservices.cpp.obj" \
+"CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj" \
+"CMakeFiles/MiniTrello.dir/syncservice.cpp.obj"
 
 # External object files for target MiniTrello
 MiniTrello_EXTERNAL_OBJECTS =
@@ -151,14 +247,22 @@ MiniTrello.exe: CMakeFiles/MiniTrello.dir/MiniTrello_autogen/mocs_compilation.cp
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/main.cpp.obj
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/columnwidget.cpp.obj
+MiniTrello.exe: CMakeFiles/MiniTrello.dir/boardmodel.cpp.obj
+MiniTrello.exe: CMakeFiles/MiniTrello.dir/boardfilterproxy.cpp.obj
+MiniTrello.exe: CMakeFiles/MiniTrello.dir/logger.cpp.obj
+MiniTrello.exe: CMakeFiles/MiniTrello.dir/platformservices.cpp.obj
+MiniTrello.exe: CMakeFiles/MiniTrello.dir/sqlstorage.cpp.obj
+MiniTrello.exe: CMakeFiles/MiniTrello.dir/syncservice.cpp.obj
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/build.make
 MiniTrello.exe: F:/Qt/6.5.3/mingw_64/lib/libQt6Widgets.a
+MiniTrello.exe: F:/Qt/6.5.3/mingw_64/lib/libQt6Sql.a
+MiniTrello.exe: F:/Qt/6.5.3/mingw_64/lib/libQt6Network.a
 MiniTrello.exe: F:/Qt/6.5.3/mingw_64/lib/libQt6Gui.a
 MiniTrello.exe: F:/Qt/6.5.3/mingw_64/lib/libQt6Core.a
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/linkLibs.rsp
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/objects1.rsp
 MiniTrello.exe: CMakeFiles/MiniTrello.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable MiniTrello.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=F:\Qt\Labs\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable MiniTrello.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\MiniTrello.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

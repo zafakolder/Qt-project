@@ -351,12 +351,17 @@ CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj: F:\Qt\Labs\boardwindow.cpp \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qcursor.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qbitmap.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabwidget.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QList \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qlist.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QVector \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qvector.h F:\Qt\Labs\columnwidget.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QFrame \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qvector.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QPair \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qpair.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QStringList \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qstringlist.h \
+ F:\Qt\Labs\columnwidget.h F:/Qt/6.5.3/mingw_64/include/QtWidgets/QFrame \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qframe.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListWidget \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistwidget.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListView \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistview.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemview.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
@@ -374,36 +379,45 @@ CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj: F:\Qt\Labs\boardwindow.cpp \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qstyle.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtabbar.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qrubberband.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QHBoxLayout \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qboxlayout.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlayout.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlayoutitem.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qboxlayout.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qgridlayout.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QVBoxLayout \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QScrollArea \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qscrollarea.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QLabel \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlabel.h \
- F:/Qt/6.5.3/mingw_64/include/QtGui/qpicture.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qiodevice.h \
- F:/Qt/6.5.3/mingw_64/include/QtGui/qtextdocument.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qurl.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QPushButton \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qpushbutton.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractbutton.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/QInputDialog \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qinputdialog.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlineedit.h \
- F:/Qt/6.5.3/mingw_64/include/QtGui/qtextcursor.h \
- F:/Qt/6.5.3/mingw_64/include/QtGui/qtextformat.h \
- F:/Qt/6.5.3/mingw_64/include/QtGui/qpen.h \
- F:/Qt/6.5.3/mingw_64/include/QtGui/qtextoption.h \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qdialog.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QString \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qstring.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QWidget \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qwidget.h F:\Qt\Labs\boardmodel.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QAbstractListModel \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractitemmodel.h \
+ F:\Qt\Labs\boardfilterproxy.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QSortFilterProxyModel \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qsortfilterproxymodel.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractproxymodel.h \
+ F:\Qt\Labs\logger.h F:/Qt/6.5.3/mingw_64/include/QtCore/QMutex \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qmutex.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qtsan_impl.h \
+ F:\Qt\Labs\platformservices.h F:\Qt\Labs\sqlstorage.h \
+ F:/Qt/6.5.3/mingw_64/include/QtSql/QSqlDatabase \
+ F:/Qt/6.5.3/mingw_64/include/QtSql/qsqldatabase.h \
+ F:/Qt/6.5.3/mingw_64/include/QtSql/qtsqlglobal.h \
+ F:/Qt/6.5.3/mingw_64/include/QtSql/qtsql-config.h \
+ F:/Qt/6.5.3/mingw_64/include/QtSql/qtsqlexports.h \
+ F:\Qt\Labs\syncservice.h F:/Qt/6.5.3/mingw_64/include/QtCore/QObject \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qobject.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QByteArray \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qbytearray.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QHash \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qhash.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/QAction \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qaction.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QCoreApplication \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreapplication.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreevent.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qeventloop.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qnativeinterface.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreapplication.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/QCloseEvent \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qevent.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreevent.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qiodevice.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qpointer.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qurl.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qeventpoint.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qvector2d.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qvectornd.h \
@@ -411,9 +425,7 @@ CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj: F:\Qt\Labs\boardwindow.cpp \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qinputdevice.h \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qscreen.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QList \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qlist.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QObject \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qobject.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QRect \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qrect.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QSize \
@@ -421,8 +433,9 @@ CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj: F:\Qt\Labs\boardwindow.cpp \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QSizeF \
  F:/Qt/6.5.3/mingw_64/include/QtGui/QTransform \
  F:/Qt/6.5.3/mingw_64/include/QtGui/qtransform.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qnativeinterface.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/QFile \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QFileDialog \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qfiledialog.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qdir.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qfile.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qfiledevice.h \
  F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/filesystem \
@@ -455,17 +468,60 @@ CMakeFiles/MiniTrello.dir/boardwindow.cpp.obj: F:\Qt\Labs\boardwindow.cpp \
  F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/codecvt \
  F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/fs_dir.h \
  F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/fs_ops.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/QJsonDocument \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qjsondocument.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qjsonvalue.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qcborvalue.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qfileinfo.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qdatetime.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qcalendar.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/qcborcommon.h \
- F:/Qt/6.5.3/mingw_64/include/QtCore/quuid.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qdialog.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QHBoxLayout \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qboxlayout.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlayout.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlayoutitem.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qboxlayout.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qgridlayout.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QInputDialog \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qinputdialog.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlineedit.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qtextcursor.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qtextdocument.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qtextformat.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qpen.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qtextoption.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QJsonArray \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qjsonarray.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qjsonvalue.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qcborvalue.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qcborcommon.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/quuid.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QJsonDocument \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qjsondocument.h \
  F:/Qt/6.5.3/mingw_64/include/QtCore/QJsonObject \
  F:/Qt/6.5.3/mingw_64/include/QtCore/qjsonobject.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/QKeySequence \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qkeysequence.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QLabel \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlabel.h \
+ F:/Qt/6.5.3/mingw_64/include/QtGui/qpicture.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QLineEdit \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlineedit.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QMenu \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmenu.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QMenuBar \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmenubar.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmenu.h \
  F:/Qt/6.5.3/mingw_64/include/QtWidgets/QMessageBox \
- F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmessagebox.h
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qmessagebox.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QPushButton \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qpushbutton.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractbutton.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QScrollArea \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qscrollarea.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QSizePolicy \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qsizepolicy.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QStatusBar \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qstatusbar.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/QTimer \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qtimer.h \
+ F:/Qt/6.5.3/mingw_64/include/QtCore/qbasictimer.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QToolBar \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtoolbar.h \
+ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QVBoxLayout

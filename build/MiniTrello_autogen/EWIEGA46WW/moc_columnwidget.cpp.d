@@ -1,5 +1,7 @@
 F:/Qt/Labs/build/MiniTrello_autogen/EWIEGA46WW/moc_columnwidget.cpp: F:/Qt/Labs/columnwidget.h \
   F:/Qt/Labs/build/MiniTrello_autogen/moc_predefs.h \
+  F:/Qt/6.5.3/mingw_64/include/QtCore/QString \
+  F:/Qt/6.5.3/mingw_64/include/QtCore/QStringList \
   F:/Qt/6.5.3/mingw_64/include/QtCore/q20memory.h \
   F:/Qt/6.5.3/mingw_64/include/QtCore/q20type_traits.h \
   F:/Qt/6.5.3/mingw_64/include/QtCore/qabstractitemmodel.h \
@@ -139,7 +141,8 @@ F:/Qt/Labs/build/MiniTrello_autogen/EWIEGA46WW/moc_columnwidget.cpp: F:/Qt/Labs/
   F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs.h \
   F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs_win.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/QFrame \
-  F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListWidget \
+  F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListView \
+  F:/Qt/6.5.3/mingw_64/include/QtWidgets/QWidget \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractitemview.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
@@ -147,7 +150,6 @@ F:/Qt/Labs/build/MiniTrello_autogen/EWIEGA46WW/moc_columnwidget.cpp: F:/Qt/Labs/
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qframe.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistview.h \
-  F:/Qt/6.5.3/mingw_64/include/QtWidgets/qlistwidget.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qrubberband.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qsizepolicy.h \
   F:/Qt/6.5.3/mingw_64/include/QtWidgets/qslider.h \
