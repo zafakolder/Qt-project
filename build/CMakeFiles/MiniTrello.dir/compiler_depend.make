@@ -3774,88 +3774,23 @@ CMakeFiles/MiniTrello.dir/syncservice.cpp.obj: F:/Qt/Labs/syncservice.cpp \
   F:/Qt/Labs/syncservice.h
 
 MiniTrello_autogen/timestamp: F:/CMake/bin/cmake.exe \
-  F:/CMake/share/cmake-4.5/Modules/CMakeCXXCompiler.cmake.in \
-  F:/CMake/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp \
   F:/CMake/share/cmake-4.5/Modules/CMakeCXXInformation.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeCommonLanguageInclude.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeCompilerIdDetection.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompilerSupport.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeFindDependencyMacro.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeGenericSystem.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeInitializeConfigs.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeLanguageInformation.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeMinGWFindMake.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeParseImplicitIncludeInfo.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeParseImplicitLinkInfo.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeParseLibraryArchitecture.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeRCCompiler.cmake.in \
   F:/CMake/share/cmake-4.5/Modules/CMakeRCInformation.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeSystem.cmake.in \
   F:/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake \
   F:/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInitialize.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeTestCompilerCommon.cmake \
-  F:/CMake/share/cmake-4.5/Modules/CMakeTestRCCompiler.cmake \
   F:/CMake/share/cmake-4.5/Modules/CheckCXXCompilerFlag.cmake \
   F:/CMake/share/cmake-4.5/Modules/CheckCXXSourceCompiles.cmake \
   F:/CMake/share/cmake-4.5/Modules/CheckIncludeFileCXX.cmake \
   F:/CMake/share/cmake-4.5/Modules/CheckLibraryExists.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/ADSP-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/ARMCC-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/ARMClang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/AdaptiveCpp-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/AppleClang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Borland-DetermineCompiler.cmake \
   F:/CMake/share/cmake-4.5/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Clang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Clang-DetermineCompilerInternal.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Cray-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/CrayClang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/DPClang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Diab-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Embarcadero-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Fujitsu-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/GHS-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake \
   F:/CMake/share/cmake-4.5/Modules/Compiler/GNU-CXX.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake \
   F:/CMake/share/cmake-4.5/Modules/Compiler/GNU.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/HP-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/IAR-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Intel-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/MSVC-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/NVHPC-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/NVIDIA-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/OrangeC-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/PGI-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/PathScale-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/PellesC-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Renesas-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/SCO-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/TI-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/TIClang-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Tasking-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/Watcom-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/XL-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake \
   F:/CMake/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake \
   F:/CMake/share/cmake-4.5/Modules/FindPackageMessage.cmake \
   F:/CMake/share/cmake-4.5/Modules/FindThreads.cmake \
@@ -3863,19 +3798,15 @@ MiniTrello_autogen/timestamp: F:/CMake/bin/cmake.exe \
   F:/CMake/share/cmake-4.5/Modules/GNUInstallDirs.cmake \
   F:/CMake/share/cmake-4.5/Modules/Internal/CMakeCXXLinkerInformation.cmake \
   F:/CMake/share/cmake-4.5/Modules/Internal/CMakeCommonLinkerInformation.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Internal/CMakeInspectCXXLinker.cmake \
   F:/CMake/share/cmake-4.5/Modules/Internal/CheckCommon.cmake \
   F:/CMake/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake \
   F:/CMake/share/cmake-4.5/Modules/Internal/CheckFlagCommonConfig.cmake \
   F:/CMake/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Internal/FeatureTesting.cmake \
   F:/CMake/share/cmake-4.5/Modules/Linker/GNU-CXX.cmake \
   F:/CMake/share/cmake-4.5/Modules/Linker/GNU.cmake \
   F:/CMake/share/cmake-4.5/Modules/Platform/Linker/GNU.cmake \
   F:/CMake/share/cmake-4.5/Modules/Platform/Linker/Windows-GNU-CXX.cmake \
   F:/CMake/share/cmake-4.5/Modules/Platform/Linker/Windows-GNU.cmake \
-  F:/CMake/share/cmake-4.5/Modules/Platform/Windows-Determine-CXX.cmake \
   F:/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU-CXX-ABI.cmake \
   F:/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU-CXX.cmake \
   F:/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU.cmake \
@@ -4489,8 +4420,6 @@ F:/Qt/6.5.3/mingw_64/include/QtCore/QSortFilterProxyModel:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qconstructormacros.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/NVIDIA-DetermineCompiler.cmake:
-
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/char_traits.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/QObject:
@@ -4561,8 +4490,6 @@ F:/Qt/6.5.3/mingw_64/include/QtCore/QStandardPaths:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qarraydata.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/DPClang-DetermineCompiler.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/qflags.h:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
@@ -4629,8 +4556,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/loca
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qcompilerdetection.h:
 
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/qhash.h:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlDependencies.cmake:
@@ -4644,8 +4569,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/clocale:
 F:/Qt/6.5.3/mingw_64/include/QtCore/qfunctionpointer.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/cstddef:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeRCCompiler.cmake.in:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qcontainertools_impl.h:
 
@@ -4704,8 +4627,6 @@ F:/Qt/6.5.3/mingw_64/include/QtCore/qlogging.h:
 F:/Qt/6.5.3/mingw_64/include/QtCore/qmap.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qeventloop.h:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/node_handle.h:
 
@@ -4785,8 +4706,6 @@ F:/Qt/6.5.3/mingw_64/include/QtGui/qtransform.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qregularexpression.h:
 
-F:/CMake/share/cmake-4.5/Modules/Internal/FeatureTesting.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/qscopedpointer.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/tr1/bessel_function.tcc:
@@ -4818,8 +4737,6 @@ F:/Qt/6.5.3/mingw_64/include/QtGui/qinputdevice.h:
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/new_allocator.h:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeParseImplicitIncludeInfo.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qsharedpointer.h:
 
@@ -4897,8 +4814,6 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-relwithdebinfo.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qtclasshelpermacros.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/qtconfigmacros.h:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/sec_api/wchar_s.h:
@@ -4916,8 +4831,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/hash
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfigVersion.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/MSVC-DetermineCompiler.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qtdeprecationmarkers.h:
 
@@ -5063,8 +4976,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/atom
 
 F:/Qt/6.5.3/mingw_64/include/QtGui/qtguiglobal.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/PellesC-DetermineCompiler.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs_win.h:
@@ -5072,8 +4983,6 @@ F:/Qt/6.5.3/mingw_64/include/QtGui/qwindowdefs_win.h:
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/fs_ops.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtWidgets/QFrame:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/AppleClang-DetermineCompiler.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtWidgets/QListView:
 
@@ -5102,8 +5011,6 @@ F:/Qt/6.5.3/mingw_64/include/QtWidgets/qsizepolicy.h:
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlPlugins.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qpointer.h:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtWidgets/qslider.h:
 
@@ -5137,8 +5044,6 @@ F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/stdio.h:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/_mingw_stdarg.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake:
-
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/x86_64-w64-mingw32/bits/c++config.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtWidgets/qtwidgetsglobal.h:
@@ -5160,8 +5065,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include-fixed/syslimi
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/algorithm:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/cstdlib:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/OrangeC-DetermineCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/array:
 
@@ -5249,11 +5152,7 @@ F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/memoryfwd.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/XL-CXX-DetermineCompiler.cmake:
-
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/nested_exception.h:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeTestRCCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/ostream_insert.h:
 
@@ -5291,8 +5190,6 @@ F:/CMake/share/cmake-4.5/Modules/Internal/CheckCommon.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_bvector.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/IAR-DetermineCompiler.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/qiodevice.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_construct.h:
@@ -5306,8 +5203,6 @@ F:/CMake/share/cmake-4.5/Modules/CMakeRCInformation.cmake:
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_heap.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/streambuf:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompilerSupport.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_iterator_base_funcs.h:
 
@@ -5333,8 +5228,6 @@ F:/Qt/6.5.3/mingw_64/include/QtWidgets/QLineEdit:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets.cmake:
 
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:
-
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_numeric.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/type_traits.h:
@@ -5346,8 +5239,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_relops.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_tempbuf.h:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/SCO-DetermineCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/stl_tree.h:
 
@@ -5380,8 +5271,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/unif
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/math.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/unique_ptr.h:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/ADSP-DetermineCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/bits/unordered_map.h:
 
@@ -5435,8 +5324,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/iosfwd:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/TIClang-DetermineCompiler.cmake:
-
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/iterator:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/_mingw_secapi.h:
@@ -5446,8 +5333,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/limits:
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/pstl/pstl_config.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/list:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Clang-DetermineCompilerInternal.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/map:
 
@@ -5466,10 +5351,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/optional:
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/pstl/execution_defs.h:
 
 MiniTrello_autogen/EWIEGA46WW/moc_boardmodel.cpp:
-
-F:/CMake/share/cmake-4.5/Modules/Platform/Windows-Determine-CXX.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/pstl/glue_algorithm_defs.h:
 
@@ -5500,8 +5381,6 @@ F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/tuple:
 F:/Qt/6.5.3/mingw_64/include/QtGui/qscreen.h:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/type_traits:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/typeinfo:
 
@@ -5545,8 +5424,6 @@ F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/_mingw_off_t.h:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginTargets.cmake:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/Watcom-DetermineCompiler.cmake:
-
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/_mingw_stat64.h:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Network/Qt6NetworkVersionlessTargets.cmake:
@@ -5558,8 +5435,6 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6/Qt6Targets.cmake:
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/malloc.h:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/process.h:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/pthread.h:
 
@@ -5587,8 +5462,6 @@ F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/signal.h:
 
 F:/Qt/Labs/boardmodel.cpp:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/Cray-DetermineCompiler.cmake:
-
 F:/Qt/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ios:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/stdint.h:
@@ -5596,8 +5469,6 @@ F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/stdint.h:
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/stdlib.h:
 
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/string.h:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/CheckCXXCompilerFlag.cmake:
 
@@ -5610,8 +5481,6 @@ F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/time.h:
 F:/Qt/Tools/mingw1120_64/x86_64-w64-mingw32/include/wchar.h:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Test/Qt6TestConfig.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Renesas-DetermineCompiler.cmake:
 
 MiniTrello_autogen/EWIEGA46WW/moc_boardfilterproxy.cpp:
 
@@ -5635,8 +5504,6 @@ F:/Qt/6.5.3/mingw_64/include/QtCore/QSizeF:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/QTimer:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/Fujitsu-DetermineCompiler.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/qcalendar.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/qcoreapplication.h:
@@ -5650,8 +5517,6 @@ F:/Qt/6.5.3/mingw_64/include/QtCore/qfiledevice.h:
 F:/Qt/6.5.3/mingw_64/include/QtCore/qjsonarray.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtCore/quuid.h:
-
-F:/CMake/share/cmake-4.5/Modules/Internal/CMakeInspectCXXLinker.cmake:
 
 F:/Qt/6.5.3/mingw_64/include/QtGui/QAction:
 
@@ -5805,8 +5670,6 @@ F:/Qt/Labs/platformservices.cpp:
 
 F:/CMake/share/cmake-4.5/Modules/FindPackageMessage.cmake:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake:
-
 F:/Qt/6.5.3/mingw_64/include/QtCore/QDir:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake:
@@ -5827,8 +5690,6 @@ F:/Qt/6.5.3/mingw_64/include/QtNetwork/QTcpServer:
 
 F:/Qt/6.5.3/mingw_64/include/QtNetwork/QTcpSocket:
 
-F:/CMake/share/cmake-4.5/Modules/CMakeSystem.cmake.in:
-
 F:/Qt/6.5.3/mingw_64/include/QtNetwork/qabstractsocket.h:
 
 F:/Qt/6.5.3/mingw_64/include/QtNetwork/qhostaddress.h:
@@ -5847,8 +5708,6 @@ CMakeFiles/4.5.1/CMakeCXXCompiler.cmake:
 
 F:/CMake/bin/cmake.exe:
 
-F:/CMake/share/cmake-4.5/Modules/CMakeCXXCompiler.cmake.in:
-
 F:/CMake/share/cmake-4.5/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateAdditionalTargetInfo.cmake:
@@ -5859,39 +5718,15 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.c
 
 F:/CMake/share/cmake-4.5/Modules/CMakeCommonLanguageInclude.cmake:
 
-F:/CMake/share/cmake-4.5/Modules/CMakeCompilerIdDetection.cmake:
-
-F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:
-
 F:/CMake/share/cmake-4.5/Modules/CMakeFindDependencyMacro.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/CMakeInitializeConfigs.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/CMakeLanguageInformation.cmake:
 
-F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateAdditionalTargetInfo.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeMinGWFindMake.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeParseImplicitLinkInfo.cmake:
-
-F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeParseLibraryArchitecture.cmake:
-
 F:/CMake/share/cmake-4.5/Modules/Linker/GNU-CXX.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInitialize.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/CMakeTestCompilerCommon.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/CheckCXXSourceCompiles.cmake:
 
@@ -5899,59 +5734,7 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/CheckIncludeFileCXX.cmake:
 
-F:/CMake/share/cmake-4.5/Modules/Compiler/ARMCC-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/ARMClang-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/AdaptiveCpp-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Borland-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Clang-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/CrayClang-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Diab-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Embarcadero-DetermineCompiler.cmake:
-
-F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateConfig.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/GHS-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake:
-
 F:/CMake/share/cmake-4.5/Modules/Compiler/GNU-CXX.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/HP-CXX-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Intel-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/NVHPC-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/PGI-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/PathScale-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/TI-DetermineCompiler.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/Tasking-DetermineCompiler.cmake:
-
-F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersion.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/FindThreads.cmake:
 
@@ -5960,8 +5743,6 @@ F:/CMake/share/cmake-4.5/Modules/GNUInstallDirs.cmake:
 F:/CMake/share/cmake-4.5/Modules/Internal/CMakeCXXLinkerInformation.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/Internal/CMakeCommonLinkerInformation.cmake:
-
-F:/CMake/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:
 
@@ -5974,6 +5755,8 @@ F:/CMake/share/cmake-4.5/Modules/Platform/Linker/GNU.cmake:
 F:/CMake/share/cmake-4.5/Modules/Platform/Linker/Windows-GNU-CXX.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU-CXX.cmake:
+
+F:/CMake/share/cmake-4.5/Modules/Platform/Windows-GNU.cmake:
 
 F:/CMake/share/cmake-4.5/Modules/Platform/Windows-Initialize.cmake:
 
@@ -6037,6 +5820,8 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointMinGW32Target.cmake:
 
+F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateAdditionalTargetInfo.cmake:
+
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake:
@@ -6068,6 +5853,8 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake:
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-relwithdebinfo.cmake:
+
+F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlTargets-relwithdebinfo.cmake:
 
@@ -6131,7 +5918,11 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginAdditionalTargetInfo.cmake:
 
+F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets.cmake:
+
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfig.cmake:
+
+F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersion.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersionImpl.cmake:
 
@@ -6162,6 +5953,8 @@ F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-relwithdeb
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake:
+
+F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateConfig.cmake:
 
 F:/Qt/6.5.3/mingw_64/lib/cmake/Qt6ZlibPrivate/Qt6ZlibPrivateConfigVersion.cmake:
 

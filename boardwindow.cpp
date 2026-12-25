@@ -266,7 +266,7 @@ void BoardWindow::onColumnDeleteRequested(ColumnWidget *column)
 void BoardWindow::onSearchChanged(const QString &text)
 {
     for (ColumnWidget *col : m_columns)
-        col->proxy()->setFilterFixedString(text);
+        col->applySearchFilter(text);
 }
 
 void BoardWindow::onSortRequested(int column)
